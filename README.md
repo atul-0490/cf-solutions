@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 13 | 13 |
+| 14 | 14 |
 
 ---
 
@@ -24,6 +24,7 @@
 - [implementation](#implementation) (2)
 - [math](#math) (9)
 - [sortings](#sortings) (1)
+- [strings](#strings) (1)
 - [two pointers](#two-pointers) (1)
 
 ---
@@ -112,6 +113,12 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2185C | [Shifted MEX](https://codeforces.com/contest/2185/problem/C) | 900 | [C++17 (GCC 7-32)](https://github.com/atul-0490/cf-solutions/blob/HEAD/2185/C%20-%20Shifted%20MEX/solution.cpp) |
+
+### strings
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1913B | [Swap and Delete](https://codeforces.com/contest/1913/problem/B) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/atul-0490/cf-solutions/blob/HEAD/1913/B%20-%20Swap%20and%20Delete/solution.cpp) |
 
 ### two pointers
 
