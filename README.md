@@ -6,18 +6,18 @@
 
 | Total Problems | Topics |
 |---|---|
-| 54 | 20 |
+| 55 | 20 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [binary search](#binary-search) (10)
+- [binary search](#binary-search) (11)
 - [bitmasks](#bitmasks) (6)
 - [brute force](#brute-force) (8)
 - [combinatorics](#combinatorics) (6)
 - [constructive algorithms](#constructive-algorithms) (10)
-- [data structures](#data-structures) (10)
+- [data structures](#data-structures) (11)
 - [dfs and similar](#dfs-and-similar) (1)
 - [dp](#dp) (8)
 - [games](#games) (2)
@@ -26,7 +26,7 @@
 - [greedy](#greedy) (20)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (8)
-- [math](#math) (30)
+- [math](#math) (31)
 - [matrices](#matrices) (1)
 - [number theory](#number-theory) (5)
 - [sortings](#sortings) (11)
@@ -49,6 +49,7 @@
 | 1904C | [Array Game](https://codeforces.com/contest/1904/problem/C) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/atul-0490/cf-solutions/blob/HEAD/1904/C%20-%20Array%20Game/solution.cpp) |
 | 1907D | [Jumping Through Segments](https://codeforces.com/contest/1907/problem/D) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/atul-0490/cf-solutions/blob/HEAD/1907/D%20-%20Jumping%20Through%20Segments/solution.cpp) |
 | 2184C | [Huge Pile](https://codeforces.com/contest/2184/problem/C) | 1100 | [C++17 (GCC 7-32)](https://github.com/atul-0490/cf-solutions/blob/HEAD/2184/C%20-%20Huge%20Pile/solution.cpp) |
+| 2259G | [Index Removal](https://codeforces.com/contest/2259/problem/G) | 1900 | [C++23 (GCC 14-64, msys2)](https://github.com/atul-0490/cf-solutions/blob/HEAD/2259/G%20-%20Index%20Removal/solution.cpp) |
 
 ### bitmasks
 
@@ -114,6 +115,7 @@
 | 1917B | [Erase First or Second Letter](https://codeforces.com/contest/1917/problem/B) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/atul-0490/cf-solutions/blob/HEAD/1917/B%20-%20Erase%20First%20or%20Second%20Letter/solution.cpp) |
 | 1919C | [Grouping Increases](https://codeforces.com/contest/1919/problem/C) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/atul-0490/cf-solutions/blob/HEAD/1919/C%20-%20Grouping%20Increases/solution.cpp) |
 | 2185D | [OutOfMemoryError](https://codeforces.com/contest/2185/problem/D) | 1100 | [C++17 (GCC 7-32)](https://github.com/atul-0490/cf-solutions/blob/HEAD/2185/D%20-%20OutOfMemoryError/solution.cpp) |
+| 2259G | [Index Removal](https://codeforces.com/contest/2259/problem/G) | 1900 | [C++23 (GCC 14-64, msys2)](https://github.com/atul-0490/cf-solutions/blob/HEAD/2259/G%20-%20Index%20Removal/solution.cpp) |
 
 ### dfs and similar
 
@@ -233,6 +235,7 @@
 | 2184D | [Unfair Game](https://codeforces.com/contest/2184/problem/D) | 1600 | [C++17 (GCC 7-32)](https://github.com/atul-0490/cf-solutions/blob/HEAD/2184/D%20-%20Unfair%20Game/solution.cpp) |
 | 2185A | [Perfect Root](https://codeforces.com/contest/2185/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/atul-0490/cf-solutions/blob/HEAD/2185/A%20-%20Perfect%20Root/solution.cpp) |
 | 2185D | [OutOfMemoryError](https://codeforces.com/contest/2185/problem/D) | 1100 | [C++17 (GCC 7-32)](https://github.com/atul-0490/cf-solutions/blob/HEAD/2185/D%20-%20OutOfMemoryError/solution.cpp) |
+| 2259G | [Index Removal](https://codeforces.com/contest/2259/problem/G) | 1900 | [C++23 (GCC 14-64, msys2)](https://github.com/atul-0490/cf-solutions/blob/HEAD/2259/G%20-%20Index%20Removal/solution.cpp) |
 
 ### matrices
 
